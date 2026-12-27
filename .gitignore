@@ -1,0 +1,20 @@
+# Arquivos locais de cada máquina
+local.md
+*.local.*
+
+# Segredos (por garantia)
+.env
+.env.*
+*.key
+.credentials.json
+.claude.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Skills de terceiros: geradas por scripts/terceiros.mjs
+terceiros/.agents/
+terceiros/pronto/
+terceiros/ativas/

@@ -1,0 +1,9 @@
+# Configuração local (exemplo)
+
+Copie para ~/.claude/local.md (o script de instalação já faz isso) e ajuste.
+Use para o que só vale nesta máquina: caminhos, ferramentas instaladas, sistema.
+Este arquivo NÃO vai para o Git: cada máquina tem o seu.
+
+- Máquina: notebook pessoal / Windows 11
+- Pasta de projetos: C:\Users\SEU_USUARIO\projetos
+- Ferramentas disponíveis: git, node, python

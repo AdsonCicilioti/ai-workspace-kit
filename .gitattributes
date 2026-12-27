@@ -1,0 +1,5 @@
+# Padrão LF para tudo, evitando conflito CRLF/LF entre Windows e Linux
+* text=auto eol=lf
+
+# Scripts do Windows ficam com CRLF
+*.ps1 text eol=crlf
